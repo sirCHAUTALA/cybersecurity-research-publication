@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this research or data, please cite it as below."
+type: dataset
+title: "Cybersecurity Awareness Among Working Professionals in Tech and Non-Tech Fields"
+authors:
+  - family-names: Chautala
+    given-names: Abhishek
+    email: abhishek00221202022@msijanakpuri.com
+    affiliation: "Department of Computer Applications, Maharaja Surajmal Institute"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Jatin
+    given-names: Harjendar Singh
+    email: harjendersingh@msijanakpuri.com
+    affiliation: "Department of Computer Applications, Maharaja Surajmal Institute"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/yourusername/cybersecurity-awareness-research"
+url: "https://github.com/yourusername/cybersecurity-awareness-research"
+abstract: >
+  In an increasingly digital world, cybersecurity awareness has become
+  a critical aspect of both professional and personal security. This
+  study explores the cybersecurity awareness levels among working 
+  professionals from diverse sectors through a structured survey of
+  2000 professionals across various industries, analyzing their 
+  knowledge of threats, security practices, and organizational policies.
+  The findings reveal significant differences between tech and non-tech
+  professionals, highlighting gaps in awareness, organizational training
+  programs, and personal security habits.
+keywords:
+  - cybersecurity
+  - awareness
+  - tech professionals
+  - non-tech professionals
+  - phishing
+  - multi-factor authentication
+  - password management
+  - VPN
+  - security training
+  - organizational policies
+license: CC-BY-4.0
+version: 1.0.0
+date-released: "2025-01-28"
+identifiers:
+  - type: other
+    value: "14290"
+    description: "Publication ID"

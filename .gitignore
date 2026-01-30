@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data files (if containing sensitive information)
+# Uncomment if needed
+# data/raw/*.csv
+# data/raw/*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Personal notes
+notes/
+scratch/
+temp/
+
+# Large files (consider using Git LFS)
+*.zip
+*.tar.gz
+*.rar
+
+# Credentials and secrets
+.env
+.env.local
+secrets.yml
+credentials.json
+
+# Output files that can be regenerated
+analysis/results/figures/*.png
+analysis/results/figures/*.jpg
+analysis/results/tables/*.csv
+
+# Except for key figures used in the paper
+!paper/figures/*.png
+!paper/figures/*.jpg
